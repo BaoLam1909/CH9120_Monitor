@@ -203,3 +203,33 @@ ModuleNotFoundError: No module named 'ui.styles'; 'ui' is not a package
 2025-12-15 03:45:16,458 - __main__ - INFO - ==============================================================
 2025-12-15 03:45:16,458 - __main__ - INFO - Initializing application
 2025-12-15 03:45:17,248 - __main__ - INFO - Application started successfully
+2025-12-15 07:20:17,974 - __main__ - INFO - ==============================================================
+2025-12-15 07:20:17,975 - __main__ - INFO - CH9120 Monitor Application Started
+2025-12-15 07:20:17,975 - __main__ - INFO - ==============================================================
+2025-12-15 07:20:17,976 - __main__ - INFO - Initializing application
+2025-12-15 07:20:20,515 - __main__ - INFO - Application started successfully
+2025-12-15 07:32:33,728 - __main__ - INFO - ==============================================================
+2025-12-15 07:32:33,729 - __main__ - INFO - CH9120 Monitor Application Started
+2025-12-15 07:32:33,729 - __main__ - INFO - ==============================================================
+2025-12-15 07:32:33,729 - __main__ - INFO - Initializing application
+2025-12-15 07:32:34,703 - __main__ - INFO - Application started successfully
+2025-12-15 07:33:47,463 - __main__ - INFO - ==============================================================
+2025-12-15 07:33:47,463 - __main__ - INFO - CH9120 Monitor Application Started
+2025-12-15 07:33:47,464 - __main__ - INFO - ==============================================================
+2025-12-15 07:33:47,464 - __main__ - INFO - Initializing application
+2025-12-15 07:33:48,438 - __main__ - INFO - Application started successfully
+2025-12-15 07:37:13,203 - __main__ - INFO - ==============================================================
+2025-12-15 07:37:13,203 - __main__ - INFO - CH9120 Monitor Application Started
+2025-12-15 07:37:13,203 - __main__ - INFO - ==============================================================
+2025-12-15 07:37:13,203 - __main__ - INFO - Initializing application
+2025-12-15 07:37:14,230 - __main__ - INFO - Application started successfully
+2025-12-15 07:38:58,692 - __main__ - INFO - ==============================================================
+2025-12-15 07:38:58,692 - __main__ - INFO - CH9120 Monitor Application Started
+2025-12-15 07:38:58,692 - __main__ - INFO - ==============================================================
+2025-12-15 07:38:58,692 - __main__ - INFO - Initializing application
+2025-12-15 07:38:59,664 - __main__ - INFO - Application started successfully
+2025-12-15 07:40:50,157 - __main__ - INFO - ==============================================================
+2025-12-15 07:40:50,157 - __main__ - INFO - CH9120 Monitor Application Started
+2025-12-15 07:40:50,157 - __main__ - INFO - ==============================================================
+2025-12-15 07:40:50,157 - __main__ - INFO - Initializing application
+2025-12-15 07:40:51,106 - __main__ - INFO - Application started successfully
